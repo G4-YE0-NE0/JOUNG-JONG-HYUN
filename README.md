@@ -1,16 +1,21 @@
-## Hi there 👋
+# 안녕하세요, G4_YE0_NE0입니다
 
-<!--
-**JOUNG-JONG-HYUN/JOUNG-JONG-HYUN** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Application Security · Vulnerability Research · Secure Coding**
 
-Here are some ideas to get you started:
+웹 애플리케이션과 데스크톱 소프트웨어의 보안에 관심이 있습니다. 코드와 실행 중의 동작을 함께 살펴보고, 발견한 문제의 원인과 수정 방법을 정리합니다.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 진행 중인 프로젝트
+
+**웹 애플리케이션 대상 자동화된 보안 취약점 진단 및 시큐어코딩 개선 시스템**
+
+캡스톤 프로젝트에서 Semgrep과 OWASP ZAP의 분석 결과를 통합하고, 개발자가 취약점을 수정한 뒤 같은 항목을 다시 검증할 수 있는 흐름을 설계하고 있습니다.
+
+- **진단** · 정적 분석(SAST)과 동적 분석(DAST) 결과를 통합하고 중복 및 오탐을 검토합니다.
+- **개선** · 진단 리포트와 코드 수정 가이드를 제공합니다.
+- **재검증** · 수정 후 동일 항목을 다시 점검해 해결 여부를 기록합니다.
+
+## 관심 분야
+
+- **웹 애플리케이션 보안** · 정적·동적 분석, 취약점 원인 분석, 시큐어코딩
+- **Windows·브라우저 보안** · 데스크톱 앱의 입력 처리와 브라우저 격리 구조
+- **보안 자동화** · 진단 결과 정리, 리포트 생성, 수정 후 재검증
