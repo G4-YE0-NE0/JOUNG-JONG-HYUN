@@ -16,11 +16,7 @@ I study web application and desktop software security. I review source code and 
 
 ## 🐞 Bug Bounty
 
-**NCSOFT Bug Bounty Award | FindtheGap**
-
-Discovered and reported one OS command injection vulnerability (CWE-78). The report was validated and earned a bounty.
-
-**FVE-2026-1384-75104** · **83P** · Reported on July 18, 2026
+FVE-2026-1384-75104** · **83P** · Reported on July 18, 2026
 
 ## 🔍 Research Interests
 
