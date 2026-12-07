@@ -12,7 +12,11 @@ I study web application and desktop software security. I review source code and 
 
 ## 🏆 Awards
 
-- **AutoHack 2026** · Korean Society of Automotive Engineers (KSAE) Special Award
+- **AUTOHACK 2026 Automotive Hacking/Defense Competition** · KSAE Cybersecurity Division Chair’s Award · Team DDalGak · November 20, 2026
+
+## 🎓 Training
+
+- **Smart Mobility Security Professional Training Program (Employment-Linked)** · Chungcheong Information Security Cluster · 40 hours · Completed November 13, 2026
 
 ## 🐞 Bug Bounty
 
