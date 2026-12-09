@@ -27,3 +27,46 @@ FVE-2026-1384-75104** · **83P** · Reported on July 18, 2026
 - **Web application security** · Static and dynamic analysis, vulnerability root cause analysis, secure coding
 - **Windows and browser security** · Desktop application input handling and browser isolation
 - **Security automation** · Findings triage, report generation, and fix verification
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- FLAG{G4_YE0_NE0_was_here} -->
